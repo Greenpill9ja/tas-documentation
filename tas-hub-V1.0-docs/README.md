@@ -19,7 +19,7 @@
 
 ## What is a TAS Hub?
 
-A **Tech & Sun (TAS) Hub** is a self-contained, solar-powered shipping-container facility that provides a community — most often a university campus — with three things it usually cannot rely on: **steady electricity, steady internet, and a safe physical space to learn and build.**
+A **Tech & Sun (TAS) Hub** is a solar-powered shipping-container facility that provides a community, most often a university campus, with three things **steady electricity, steady internet, and a safe physical space to learn and build.**
 
 Each hub combines:
 
